@@ -2,6 +2,13 @@
 
 Welcome to the Practice-Repo-for-Jordan-Stanchev-Course wiki!
 
+Here's what this page covers: 
+- [Creating a table](#Creating-a-table)
+- [Using ordered and unordered lists](#Using-ordered-and-unordered-lists)
+- [Adding emphasis in markdown](#Adding-emphasis-in-markdown)
+- [Adding an image](#Adding-an-image)
+- [Creating a mail link](#Creating-a-mail-link)
+
 ## Creating a table
 Here is some text: 
 
@@ -45,4 +52,4 @@ Here is an image of an angry cat. I think they are adorable hehe! I love cats, t
 I've also uploaded this image to my repository. :) P.S. I do not own this image. 
 
 ## Creating a mail link
-If you want to chat or just really love cats, you can [email me](mailto:neatstacks@gmail.com). <--- Just click here to send me an email.    
+If you want to chat or just really love cats, you can [email me](mailto:neatstacks@gmail.com). <--- Click here to send me an email.    
