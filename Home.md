@@ -38,5 +38,11 @@ Oh wow! That was very cool. Let's also add the underline.
 YAY! Lovely! Now, let us get moving. 
 
 ## Adding an image
+Here is an image of an angry cat. I think they are adorable hehe! I love cats, they are very dear to me. Maybe some day I'll show you my little cat Chichi! 
 
+![i-keep-seeing-this-angry-cat-meme-does-anyone-know-what-v0-0o96ygkg9jw91 (1)](https://github.com/user-attachments/assets/5c5f606b-7445-4bf8-aeb3-10eb07ba2fe6)
 
+I've also uploaded this image to my repository. :) P.S. I do not own this image. 
+
+## Creating a mail link
+If you want to chat or just really love cats, you can [email me](mailto:neatstacks@gmail.com). <--- Just click here to send me an email.    
