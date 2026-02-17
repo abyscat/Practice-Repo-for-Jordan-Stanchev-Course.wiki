@@ -8,6 +8,7 @@ Here's what this page covers:
 - [Adding emphasis in markdown](#Adding-emphasis-in-markdown)
 - [Adding an image](#Adding-an-image)
 - [Creating a mail link](#Creating-a-mail-link)
+- [Creating a link to a YouTube video](#Creating-a-link-to-a-Youtube-video)
 
 ## Creating a table
 Here is some text: 
@@ -53,3 +54,11 @@ I've also uploaded this image to my repository. :) P.S. I do not own this image.
 
 ## Creating a mail link
 If you want to chat or just really love cats, you can [email me](mailto:neatstacks@gmail.com). <--- Click here to send me an email.    
+
+## Creating a link to a YouTube video
+Here is one of my favourite songs of 2025: 
+
+<div align="left">
+    <a href="https://www.youtube.com/watch?v=m4_9TFeMfJE&list=RDm4_9TFeMfJE&start_radio=1">
+    </a>
+</div>
